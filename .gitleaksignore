@@ -1,0 +1,47 @@
+# Historical dead credentials (confirmed dead by owner 2026-12-31); fingerprints only, future commits still scanned.
+0765ae9342bae4f6a431d37fb6af093c0f195a7d:.env.example:generic-api-key:41
+0fa4154a9485ed05554e4f565bc052225a554686:FRONTEND.md:generic-api-key:611
+14f0524e2d93d77981875718eb102c8a03d066ee:tests/test_all_endpoints.py:generic-api-key:27
+1d6a340f6fbddda2ff031c83eacf339b7543adda:.build-hashes.json:generic-api-key:3
+2054842f104d59e11501674de5edb5ed3489b02c:API.md:generic-api-key:188
+2054842f104d59e11501674de5edb5ed3489b02c:API.md:generic-api-key:189
+2054842f104d59e11501674de5edb5ed3489b02c:api-gateway/kong.yml:generic-api-key:96
+2054842f104d59e11501674de5edb5ed3489b02c:test_otp.py:generic-api-key:16
+22acdd675b7663f1b55340f7d78f0baebd818a83:.github/workflows/purchase-http-checks.yml:generic-api-key:38
+22acdd675b7663f1b55340f7d78f0baebd818a83:orchestrators/ticket-purchase-orchestrator/tests/conftest.py:generic-api-key:3
+4117d1d9bf9d9958e378f1754de8c19d5d5f574b:API.md:generic-api-key:226
+4117d1d9bf9d9958e378f1754de8c19d5d5f574b:API.md:generic-api-key:402
+4117d1d9bf9d9958e378f1754de8c19d5d5f574b:API.md:generic-api-key:412
+4117d1d9bf9d9958e378f1754de8c19d5d5f574b:FRONTEND.md:generic-api-key:124
+4117d1d9bf9d9958e378f1754de8c19d5d5f574b:FRONTEND.md:generic-api-key:239
+4117d1d9bf9d9958e378f1754de8c19d5d5f574b:FRONTEND.md:generic-api-key:249
+42b1874f40f50f80921760879ff22368f183bf59:OBSERVABILITY_VERIFICATION.md:generic-api-key:34
+50b305aaf8b3003610b76c9ea42de66098c5a1cd:K8S_TIMEOUT_FIX_SUMMARY.md:curl-auth-header:137
+596fffb0bb01910c9a29fb391805bac08bf67d12:rabbitmq/definitions.json:generic-api-key:5
+701cf917f5c65fdd0243cec4f05325ab156afaee:.env:generic-api-key:21
+7e9d3e204dc72ab163c7d7dc2605fe1edc77f17e:k8s/base/EXAMPLE secrets.local.yaml:generic-api-key:8
+7e9d3e204dc72ab163c7d7dc2605fe1edc77f17e:k8s/base/EXAMPLE secrets.local.yaml:generic-api-key:9
+97829dcf527437e016a9f90e1b4c59d73d6dd31d:orchestrator-service/src/orchestrators/verification_orchestrator.py:generic-api-key:15
+9ff772368183cdeda3feea85fd9d6b6dcf1273c4:LOCAL_DEV_SETUP.md:generic-api-key:34
+9ff772368183cdeda3feea85fd9d6b6dcf1273c4:LOCAL_DEV_SETUP.md:generic-api-key:57
+a80ed8f5f9f6e2fcd20add54fefbfe978055cfd1:API.md:generic-api-key:195
+a80ed8f5f9f6e2fcd20add54fefbfe978055cfd1:API.md:generic-api-key:196
+a80ed8f5f9f6e2fcd20add54fefbfe978055cfd1:API.md:generic-api-key:233
+a80ed8f5f9f6e2fcd20add54fefbfe978055cfd1:API.md:generic-api-key:762
+c563c56aa3ab36f09e4f3a828a15ffeb6317adaf:API.md:generic-api-key:157
+c563c56aa3ab36f09e4f3a828a15ffeb6317adaf:API.md:generic-api-key:167
+c563c56aa3ab36f09e4f3a828a15ffeb6317adaf:API.md:generic-api-key:18
+c563c56aa3ab36f09e4f3a828a15ffeb6317adaf:API.md:generic-api-key:81
+c563c56aa3ab36f09e4f3a828a15ffeb6317adaf:FRONTEND.md:generic-api-key:10
+c563c56aa3ab36f09e4f3a828a15ffeb6317adaf:FRONTEND.md:generic-api-key:135
+c563c56aa3ab36f09e4f3a828a15ffeb6317adaf:LOCAL_DEV_SETUP.md:generic-api-key:152
+c563c56aa3ab36f09e4f3a828a15ffeb6317adaf:TESTING.md:generic-api-key:91
+cdd0172dee1a75c4b9cb6bd0a8f50f4aa64409e6:README.md:generic-api-key:276
+cdd0172dee1a75c4b9cb6bd0a8f50f4aa64409e6:README.md:generic-api-key:378
+cdd0172dee1a75c4b9cb6bd0a8f50f4aa64409e6:README.md:generic-api-key:657
+ce73f059d37048962cba37aea0dfb8f486f46e5e:LOCAL_DEV_SETUP.md:generic-api-key:110
+ce73f059d37048962cba37aea0dfb8f486f46e5e:LOCAL_DEV_SETUP.md:generic-api-key:180
+d6f3de1230d09cad79bb3bb809bfc6ff434b19b6:.agent/workflows/start-backend.md:curl-auth-header:33
+d6f3de1230d09cad79bb3bb809bfc6ff434b19b6:.agent/workflows/start-backend.md:curl-auth-header:34
+dd0792b7add61b6a2949a19003a93a70bec60f00:LOCAL_DEV_SETUP.md:generic-api-key:395
+df41a6a647fddb0ddb78256fa175476b00a4ec3d:k8s/base/configuration.yaml:generic-api-key:261
